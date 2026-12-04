@@ -1,0 +1,14 @@
+.streambar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:10px 14px;margin-bottom:12px}
+.streambar label{display:flex;align-items:center;gap:10px;font-weight:700}
+.streambar select{font-size:16px;font-weight:700;padding:9px 14px;border-radius:12px;border:2px solid var(--brand);background:var(--card);color:var(--brand);min-width:190px}
+.streambar .sinfo2{color:var(--muted);font-size:12.5px}
+.subj{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:10px 10px 12px;margin-bottom:10px}
+.subj-h{display:flex;justify-content:space-between;align-items:center;margin:0 4px 8px}
+.subj-h b{font-size:15px}.subj-h .stot{font-size:12px;font-weight:700;background:var(--pend);padding:3px 10px;border-radius:99px;color:var(--muted)}
+.tiles.two{grid-template-columns:1fr 1fr}
+.subj .tile{box-shadow:none;background:var(--pend)}
+.subj .tile.err{background:var(--bad-bg)}
+.note-na{font-size:12px;color:var(--muted);margin:2px 4px}
+.grid td.na{background:var(--pend)}
+.grid td.subs{font-size:11px;color:var(--muted);padding:4px 8px;min-width:150px}
+.pill.todo{background:var(--pend);color:var(--muted)}

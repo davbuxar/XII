@@ -1,0 +1,448 @@
+/* Sample data for DEMO MODE only (fake students). */
+window.SU_DEMO = {
+ "config": {
+  "SchoolName": "DEMO +2 SCHOOL (SAMPLE DATA)",
+  "SchoolCode": "99999",
+  "ClassName": "12th",
+  "TitleLine": "\"इन्टरमीडिएट वार्षिक परीक्षा, 2027 में सम्मिलित होने वाले नियमित कोटि के परीक्षार्थियों की उत्प्रेषण (Sent-up) / जाँच परीक्षा, 2026 का प्राप्तांक पंजी ({STREAM})—\"",
+  "FooterRight": "+2 विद्यालय / महाविद्यालय प्रधान का हस्ताक्षर एवं मुहर",
+  "PassPercent": 30,
+  "PassEachComponent": "TRUE",
+  "AggregateSlots": "L1,L2,E1,E2,E3",
+  "ResultSlots": "L1,L2,E1,E2,E3",
+  "NameBlockOrder": "NAME,MOTHER,FATHER",
+  "EntryLocked": "FALSE"
+ },
+ "subjects": [
+  {
+   "SubjectName": "HINDI",
+   "PrintName": "HINDI",
+   "Group": "LANGUAGE",
+   "Stream": "ALL",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "ENGLISH",
+   "PrintName": "ENG",
+   "Group": "LANGUAGE",
+   "Stream": "ALL",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "URDU",
+   "PrintName": "URDU",
+   "Group": "LANGUAGE",
+   "Stream": "ALL",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "Physics",
+   "PrintName": "Physics",
+   "Group": "ELECTIVE",
+   "Stream": "SCIENCE",
+   "TheoryFull": 70,
+   "PracticalFull": 30
+  },
+  {
+   "SubjectName": "Chemistry",
+   "PrintName": "Chemistry",
+   "Group": "ELECTIVE",
+   "Stream": "SCIENCE",
+   "TheoryFull": 70,
+   "PracticalFull": 30
+  },
+  {
+   "SubjectName": "Biology",
+   "PrintName": "Biology",
+   "Group": "ELECTIVE",
+   "Stream": "SCIENCE",
+   "TheoryFull": 70,
+   "PracticalFull": 30
+  },
+  {
+   "SubjectName": "Mathematics",
+   "PrintName": "Maths",
+   "Group": "ELECTIVE",
+   "Stream": "SCIENCE",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "History",
+   "PrintName": "History",
+   "Group": "ELECTIVE",
+   "Stream": "ARTS",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "Geography",
+   "PrintName": "Geography",
+   "Group": "ELECTIVE",
+   "Stream": "ARTS",
+   "TheoryFull": 70,
+   "PracticalFull": 30
+  },
+  {
+   "SubjectName": "Political Science",
+   "PrintName": "Pol. Sci.",
+   "Group": "ELECTIVE",
+   "Stream": "ARTS",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "Economics",
+   "PrintName": "Economics",
+   "Group": "ELECTIVE",
+   "Stream": "ARTS",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "Accountancy",
+   "PrintName": "Accountancy",
+   "Group": "ELECTIVE",
+   "Stream": "COMMERCE",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "Business Studies",
+   "PrintName": "Bus. Studies",
+   "Group": "ELECTIVE",
+   "Stream": "COMMERCE",
+   "TheoryFull": 100,
+   "PracticalFull": 0
+  },
+  {
+   "SubjectName": "Computer Science",
+   "PrintName": "Comp. Sci.",
+   "Group": "ELECTIVE",
+   "Stream": "COMMERCE",
+   "TheoryFull": 70,
+   "PracticalFull": 30
+  }
+ ],
+ "students": [
+  {
+   "SlNo": 1,
+   "RegNo": "R-999990001-25",
+   "StudentName": "SAMPLE SCI STUDENT 1",
+   "MotherName": "SAMPLE MOTHER 1",
+   "FatherName": "SAMPLE FATHER 1",
+   "Gender": "M",
+   "Stream": "SCIENCE",
+   "Lang1": "HINDI",
+   "Lang2": "URDU",
+   "Elective1": "Physics",
+   "Elective2": "Chemistry",
+   "Elective3": "Biology",
+   "Additional1": "URDU",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 2,
+   "RegNo": "R-999990002-25",
+   "StudentName": "SAMPLE SCI STUDENT 2",
+   "MotherName": "SAMPLE MOTHER 2",
+   "FatherName": "SAMPLE FATHER 2",
+   "Gender": "F",
+   "Stream": "SCIENCE",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "Physics",
+   "Elective2": "Chemistry",
+   "Elective3": "Mathematics",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 3,
+   "RegNo": "R-999990003-25",
+   "StudentName": "SAMPLE SCI STUDENT 3",
+   "MotherName": "SAMPLE MOTHER 3",
+   "FatherName": "SAMPLE FATHER 3",
+   "Gender": "M",
+   "Stream": "SCIENCE",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "Physics",
+   "Elective2": "Chemistry",
+   "Elective3": "Biology",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 4,
+   "RegNo": "R-999990004-25",
+   "StudentName": "SAMPLE SCI STUDENT 4",
+   "MotherName": "SAMPLE MOTHER 4",
+   "FatherName": "SAMPLE FATHER 4",
+   "Gender": "F",
+   "Stream": "SCIENCE",
+   "Lang1": "HINDI",
+   "Lang2": "URDU",
+   "Elective1": "Physics",
+   "Elective2": "Chemistry",
+   "Elective3": "Mathematics",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 5,
+   "RegNo": "R-999990005-25",
+   "StudentName": "SAMPLE SCI STUDENT 5",
+   "MotherName": "SAMPLE MOTHER 5",
+   "FatherName": "SAMPLE FATHER 5",
+   "Gender": "M",
+   "Stream": "SCIENCE",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "Physics",
+   "Elective2": "Chemistry",
+   "Elective3": "Biology",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 1,
+   "RegNo": "R-999990006-25",
+   "StudentName": "SAMPLE ART STUDENT 1",
+   "MotherName": "SAMPLE MOTHER 6",
+   "FatherName": "SAMPLE FATHER 6",
+   "Gender": "F",
+   "Stream": "ARTS",
+   "Lang1": "HINDI",
+   "Lang2": "URDU",
+   "Elective1": "History",
+   "Elective2": "Geography",
+   "Elective3": "Political Science",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 2,
+   "RegNo": "R-999990007-25",
+   "StudentName": "SAMPLE ART STUDENT 2",
+   "MotherName": "SAMPLE MOTHER 7",
+   "FatherName": "SAMPLE FATHER 7",
+   "Gender": "M",
+   "Stream": "ARTS",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "History",
+   "Elective2": "Political Science",
+   "Elective3": "Economics",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 3,
+   "RegNo": "R-999990008-25",
+   "StudentName": "SAMPLE ART STUDENT 3",
+   "MotherName": "SAMPLE MOTHER 8",
+   "FatherName": "SAMPLE FATHER 8",
+   "Gender": "F",
+   "Stream": "ARTS",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "History",
+   "Elective2": "Geography",
+   "Elective3": "Political Science",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 4,
+   "RegNo": "R-999990009-25",
+   "StudentName": "SAMPLE ART STUDENT 4",
+   "MotherName": "SAMPLE MOTHER 9",
+   "FatherName": "SAMPLE FATHER 9",
+   "Gender": "M",
+   "Stream": "ARTS",
+   "Lang1": "HINDI",
+   "Lang2": "URDU",
+   "Elective1": "History",
+   "Elective2": "Political Science",
+   "Elective3": "Economics",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 5,
+   "RegNo": "R-999990010-25",
+   "StudentName": "SAMPLE ART STUDENT 5",
+   "MotherName": "SAMPLE MOTHER 10",
+   "FatherName": "SAMPLE FATHER 10",
+   "Gender": "F",
+   "Stream": "ARTS",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "History",
+   "Elective2": "Geography",
+   "Elective3": "Political Science",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 1,
+   "RegNo": "R-999990011-25",
+   "StudentName": "SAMPLE COM STUDENT 1",
+   "MotherName": "SAMPLE MOTHER 11",
+   "FatherName": "SAMPLE FATHER 11",
+   "Gender": "M",
+   "Stream": "COMMERCE",
+   "Lang1": "HINDI",
+   "Lang2": "URDU",
+   "Elective1": "Accountancy",
+   "Elective2": "Business Studies",
+   "Elective3": "Economics",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 2,
+   "RegNo": "R-999990012-25",
+   "StudentName": "SAMPLE COM STUDENT 2",
+   "MotherName": "SAMPLE MOTHER 12",
+   "FatherName": "SAMPLE FATHER 12",
+   "Gender": "F",
+   "Stream": "COMMERCE",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "Accountancy",
+   "Elective2": "Business Studies",
+   "Elective3": "Computer Science",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 3,
+   "RegNo": "R-999990013-25",
+   "StudentName": "SAMPLE COM STUDENT 3",
+   "MotherName": "SAMPLE MOTHER 13",
+   "FatherName": "SAMPLE FATHER 13",
+   "Gender": "M",
+   "Stream": "COMMERCE",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "Accountancy",
+   "Elective2": "Business Studies",
+   "Elective3": "Economics",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 4,
+   "RegNo": "R-999990014-25",
+   "StudentName": "SAMPLE COM STUDENT 4",
+   "MotherName": "SAMPLE MOTHER 14",
+   "FatherName": "SAMPLE FATHER 14",
+   "Gender": "F",
+   "Stream": "COMMERCE",
+   "Lang1": "HINDI",
+   "Lang2": "URDU",
+   "Elective1": "Accountancy",
+   "Elective2": "Business Studies",
+   "Elective3": "Computer Science",
+   "Additional1": "",
+   "Additional2": ""
+  },
+  {
+   "SlNo": 5,
+   "RegNo": "R-999990015-25",
+   "StudentName": "SAMPLE COM STUDENT 5",
+   "MotherName": "SAMPLE MOTHER 15",
+   "FatherName": "SAMPLE FATHER 15",
+   "Gender": "M",
+   "Stream": "COMMERCE",
+   "Lang1": "HINDI",
+   "Lang2": "ENGLISH",
+   "Elective1": "Accountancy",
+   "Elective2": "Business Studies",
+   "Elective3": "Economics",
+   "Additional1": "",
+   "Additional2": ""
+  }
+ ],
+ "marks": {
+  "R-999990001-25": {
+   "L1": 60,
+   "L2": 77,
+   "E1_T": 39,
+   "E1_P": 26,
+   "E2_T": 61,
+   "E2_P": 22,
+   "E3_T": 31,
+   "E3_P": 28
+  },
+  "R-999990002-25": {
+   "L1": 61,
+   "L2": 75,
+   "E1_T": 45,
+   "E1_P": 24,
+   "E2_T": 61,
+   "E2_P": 29,
+   "E3_T": 80
+  },
+  "R-999990003-25": {
+   "L1": 75,
+   "L2": 65,
+   "E1_T": 40,
+   "E1_P": 24,
+   "E2_T": 40,
+   "E2_P": 29,
+   "E3_T": 55,
+   "E3_P": 21
+  },
+  "R-999990006-25": {
+   "L1": 49,
+   "L2": 50,
+   "E1_T": 82,
+   "E2_T": 33,
+   "E2_P": 25,
+   "E3_T": 46
+  },
+  "R-999990007-25": {
+   "L1": 62,
+   "L2": 70,
+   "E1_T": 83,
+   "E2_T": 69,
+   "E3_T": 90
+  },
+  "R-999990008-25": {
+   "L1": 72,
+   "L2": 65,
+   "E1_T": 81,
+   "E2_T": 59,
+   "E2_P": 23,
+   "E3_T": 68
+  },
+  "R-999990011-25": {
+   "L1": 51,
+   "L2": 42,
+   "E1_T": 53,
+   "E2_T": 76,
+   "E3_T": 58
+  },
+  "R-999990012-25": {
+   "L1": 61,
+   "L2": 67,
+   "E1_T": 85,
+   "E2_T": 64,
+   "E3_T": 57,
+   "E3_P": 29
+  },
+  "R-999990013-25": {
+   "L1": 69,
+   "L2": 76,
+   "E1_T": 67,
+   "E2_T": 79,
+   "E3_T": 82
+  }
+ }
+};
