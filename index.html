@@ -4,9 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3b4cca">
-<title>Class 12 Sent-Up</title>
-<link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="css/extra.css">
+<title>Sent-Up Marks Register</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -14,7 +13,7 @@
   <div class="brand">
     <div class="logo">📘</div>
     <div class="brand-txt">
-      <div class="school" id="hdrSchool">Class 12 Sent-Up Register</div>
+      <div class="school" id="hdrSchool">Sent-Up Marks Register</div>
       <div class="meta" id="hdrMeta">Loading…</div>
     </div>
   </div>
@@ -35,14 +34,12 @@
 
 <main>
   <!-- ============ MARKS ENTRY ============ -->
-  <div class="streambar"><label>Stream <select id="streamSel"></select></label><span class="sinfo2" id="streamInfo"></span></div>
-
   <section id="view-entry" class="view">
     <div class="pbar"><i id="pfill"></i></div>
     <div class="progress" id="progress"></div>
 
     <div class="toolbar">
-      <div class="searchbox"><span>🔎</span><input id="search" type="search" placeholder="Search name, reg. no." autocomplete="off"></div>
+      <div class="searchbox"><span>🔎</span><input id="search" type="search" placeholder="Search name, reg. no., sl. no." autocomplete="off"></div>
       <div class="seg" id="viewSeg">
         <button data-mode="cards" class="on">☰ Cards</button>
         <button data-mode="grid">▦ Grid</button>
@@ -113,15 +110,13 @@
 <div class="toast" id="toast" hidden></div>
 
 <script src="config.js"></script>
-<script src="../vendor/exceljs.min.js"></script>
-<script src="../vendor/jspdf.umd.min.js"></script>
-<script src="js/demo-data12.js"></script>
-<script src="../js/model.js"></script>
-<script src="js/model12.js"></script>
-<script src="../js/api.js"></script>
-<script src="../js/export-xlsx.js"></script>
-<script src="js/export-xlsx12.js"></script>
-<script src="js/export-pdf12.js"></script>
-<script src="js/app12.js"></script>
+<script src="vendor/exceljs.min.js"></script>
+<script src="vendor/jspdf.umd.min.js"></script>
+<script src="js/demo-data.js"></script>
+<script src="js/model.js"></script>
+<script src="js/api.js"></script>
+<script src="js/export-xlsx.js"></script>
+<script src="js/export-pdf.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>

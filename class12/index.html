@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b4cca">
+<title>Class 12 Sent-Up Marks Register</title>
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="css/extra.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <div class="logo">📘</div>
+    <div class="brand-txt">
+      <div class="school" id="hdrSchool">Class 12 Sent-Up Register</div>
+      <div class="meta" id="hdrMeta">Loading…</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span class="chip" id="saveChip">–</span>
+    <button class="icon" id="btnReload" title="Reload from Google Sheet" aria-label="Reload">⟳</button>
+    <button class="icon solid" id="btnSave" title="Save now" aria-label="Save">💾</button>
+    <button class="icon" id="btnLogout" title="Lock" aria-label="Lock" hidden>🔒</button>
+  </div>
+</header>
+
+<div class="banner" id="banner" hidden></div>
+
+<nav class="tabs">
+  <button class="tab active" data-view="entry"><span class="ti">✏️</span><span>Marks Entry</span></button>
+  <button class="tab" data-view="report"><span class="ti">📄</span><span>Report</span></button>
+</nav>
+
+<main>
+  <!-- ============ MARKS ENTRY ============ -->
+  <div class="streambar"><label>Stream <select id="streamSel"></select></label><span class="sinfo2" id="streamInfo"></span></div>
+
+  <section id="view-entry" class="view">
+    <div class="pbar"><i id="pfill"></i></div>
+    <div class="progress" id="progress"></div>
+
+    <div class="toolbar">
+      <div class="searchbox"><span>🔎</span><input id="search" type="search" placeholder="Search name, reg. no." autocomplete="off"></div>
+      <div class="seg" id="viewSeg">
+        <button data-mode="cards" class="on">☰ Cards</button>
+        <button data-mode="grid">▦ Grid</button>
+      </div>
+    </div>
+    <div class="chips" id="filterChips">
+      <button class="fc on" data-f="all">All</button>
+      <button class="fc" data-f="incomplete">Pending</button>
+      <button class="fc" data-f="complete">Done</button>
+      <button class="fc" data-f="errors">Errors</button>
+    </div>
+
+    <div id="listWrap" class="list"></div>
+
+    <div id="gridBox" hidden>
+      <div class="hint">Use <kbd>Enter</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Tab</kbd> to move · type <kbd>AB</kbd> for absent.
+        <label class="inline">Enter goes
+          <select id="enterDir"><option value="down">↓ down</option><option value="right">→ right</option></select></label>
+      </div>
+      <div class="grid-wrap" id="gridWrap"><div class="empty">Loading…</div></div>
+    </div>
+  </section>
+
+  <!-- ============ REPORT ============ -->
+  <section id="view-report" class="view" hidden>
+    <div class="stats" id="stats"></div>
+    <div class="actions">
+      <button class="btn big pdf" id="btnPdf"><span>⬇</span> Download PDF</button>
+      <button class="btn big xls" id="btnXlsx"><span>⬇</span> Download Excel</button>
+      <button class="btn big" id="btnPrint"><span>🖨</span> Print</button>
+    </div>
+    <div class="note" id="reportNote"></div>
+    <div class="prev-head">
+      <b>Register preview</b>
+      <span class="zoom"><button id="zOut">−</button><span id="zVal">100%</span><button id="zIn">+</button></span>
+    </div>
+    <div class="paper-wrap"><div class="paper" id="paper"></div></div>
+  </section>
+</main>
+
+<!-- student entry sheet (mobile friendly) -->
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-head">
+    <button class="icon dark" id="shClose" aria-label="Back">←</button>
+    <div class="sh-title"><div id="shName"></div><div id="shReg"></div></div>
+    <div class="sh-pos" id="shPos"></div>
+  </div>
+  <div class="sheet-body" id="shBody"></div>
+  <div class="sheet-foot">
+    <button class="btn nav" id="shPrev">‹ Prev</button>
+    <div class="sh-sum"><div><small>Aggregate</small><b id="shAgg">–</b></div><div id="shRes"></div></div>
+    <button class="btn nav primary" id="shNext">Next ›</button>
+  </div>
+</div>
+
+<div class="overlay" id="login" hidden>
+  <form class="card" id="loginForm" autocomplete="off">
+    <div class="lock">🔐</div>
+    <h2>Sign in</h2>
+    <p class="muted">Enter the PIN given by the school administrator.</p>
+    <label>PIN<input id="pin" type="password" inputmode="numeric" required autofocus></label>
+    <label>Your name <span class="muted">(shown as “updated by”)</span><input id="user" type="text" required></label>
+    <div class="err" id="loginErr"></div>
+    <button class="btn primary wide" type="submit">Open register</button>
+  </form>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="config.js"></script>
+<script src="../vendor/exceljs.min.js"></script>
+<script src="../vendor/jspdf.umd.min.js"></script>
+<script src="js/demo-data12.js"></script>
+<script src="../js/model.js"></script>
+<script src="js/model12.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/export-xlsx.js"></script>
+<script src="js/export-xlsx12.js"></script>
+<script src="js/export-pdf12.js"></script>
+<script src="js/app12.js"></script>
+</body>
+</html>
